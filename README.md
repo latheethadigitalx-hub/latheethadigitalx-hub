@@ -1,7 +1,6 @@
 # 👋 Hi, I'm Latheetha EA
 
-## 🚀 Digital Marketing Expert in Palakkad | Founder of Latheetha DigitalX
-
+## 🚀 Digital Marketing Expert in Palakkad 
 I help businesses grow online through **SEO,Social Media Marketing and Web Development**.
 
 🌐 **Website:** https://latheethadigitalx.com
